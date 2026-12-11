@@ -6,11 +6,15 @@ I work with data, build analytical projects, explore statistical methods and occ
 
 ---
 
-### `01` — Languages & Databases
+### `01` — Programming Languages
 
-[![Languages](https://skillicons.dev/icons?i=py,r,c,cpp,java,mysql,postgres,mongodb,redis&perline=9)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,r,c,cpp,java&perline=7)](https://skillicons.dev)
 
-### `02` — Data Science & Machine Learning
+### `02` — Databases
+
+[![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=7)](https://skillicons.dev)
+
+### `03` — Data Science & Machine Learning
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -19,21 +23,24 @@ I work with data, build analytical projects, explore statistical methods and occ
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-### `03` — Business Intelligence & Statistics
+### `04` — Business Intelligence & Statistical Software
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-742774?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square&logo=ibm&logoColor=white)
 ![EViews](https://img.shields.io/badge/EViews-555555?style=flat-square)
 ![JMP](https://img.shields.io/badge/JMP-005B9A?style=flat-square)
-![Power Query](https://img.shields.io/badge/Power_Query-742774?style=flat-square)
 ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
+### `05` — Development Tools
 
-### `04` — Development & Environment
+[![Development](https://skillicons.dev/icons?i=git,github,vscode,idea&perline=7)](https://skillicons.dev)
 
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,linux,kali,arch&perline=7)](https://skillicons.dev)
+### `06` — Operating Systems
+
+[![Operating Systems](https://skillicons.dev/icons?i=linux,kali,arch&perline=7)](https://skillicons.dev)
 
 
 ---
