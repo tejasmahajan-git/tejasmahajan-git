@@ -1,16 +1,61 @@
-## Hi there 👋
+Hi, I'm Tejas 👋
+Data Analytics | Business Intelligence | Decision Science
 
-<!--
-**tejasmahajan-git/tejasmahajan-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Interested in transforming data into actionable business insights through statistical analysis, visualization and machine learning.
 
-Here are some ideas to get you started:
+TECHNICAL SKILLS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+PROGRAMMING & DATABASES
+Python
+R
+C
+C++
+Java
+MySQL
+PostgreSQL
+MongoDB
+Redis
+
+DATA SCIENCE & STATISTICS
+NumPy
+Pandas
+Scikit-learn
+Matplotlib
+Seaborn
+SPSS
+EViews
+JMP
+
+BUSINESS INTELLIGENCE
+Power BI
+Tableau
+Power Query
+Google Analytics
+Excel
+
+DEVELOPMENT TOOLS
+Git
+GitHub
+VS Code
+JetBrains
+
+
+FEATURED PROJECTS
+- Marketing Analytics
+- Census Income Classification
+- Financial / Portfolio Analytics
+- 
+## Languages and Tools
+
+[![My Skills](https://skillicons.dev/icons?i=py,r,c,cpp,java,mysql,postgres,mongodb,redis,sklearn,git,github,vscode,idea&perline=7)](https://skillicons.dev)
+
+### Additional Analytics Tools
+
+- **Statistical Software:** SPSS, EViews, JMP
+- **Visualization:** Power BI, Tableau, Matplotlib, Seaborn
+- **Data Manipulation:** NumPy, Pandas, Power Query
+- **Web Analytics:** Google Analytics
+
+CONNECT WITH ME
+
+LinkedIn · GitHub
