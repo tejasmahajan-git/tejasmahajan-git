@@ -1,83 +1,61 @@
-Hi, I'm Tejas 👋
-Data Analytics | Business Intelligence | Decision Science
+# Tejas Mahajan
 
-Interested in transforming data into actionable business insights through statistical analysis, visualization and machine learning.
+**Data Analytics · Business Intelligence · Statistical Modelling**
 
-TECHNICAL SKILLS
+I work with data, build analytical projects, explore statistical methods and occasionally venture into programming.
 
-PROGRAMMING & DATABASES
-Python
-R
-C
-C++
-Java
-MySQL
-PostgreSQL
-MongoDB
-Redis
+---
 
-DATA SCIENCE & STATISTICS
-NumPy
-Pandas
-Scikit-learn
-Matplotlib
-Seaborn
-SPSS
-EViews
-JMP
+### `01` — Languages & Databases
 
-BUSINESS INTELLIGENCE
-Power BI
-Tableau
-Power Query
-Google Analytics
-Excel
+[![Languages](https://skillicons.dev/icons?i=py,r,c,cpp,java,mysql,postgres,mongodb,redis&perline=9)](https://skillicons.dev)
 
-DEVELOPMENT TOOLS
-Git
-GitHub
-VS Code
-JetBrains
+### `02` — Data Science & Machine Learning
 
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-FEATURED PROJECTS
-- Marketing Analytics
-- Census Income Classification
-- Financial / Portfolio Analytics
-- 
-## Languages and Tools
+### `03` — Business Intelligence & Statistics
 
-[![My Skills](https://skillicons.dev/icons?i=py,r,c,cpp,java,mysql,postgres,mongodb,redis,sklearn,git,github,vscode,idea&perline=7)](https://skillicons.dev)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square&logo=ibm&logoColor=white)
+![EViews](https://img.shields.io/badge/EViews-555555?style=flat-square)
+![JMP](https://img.shields.io/badge/JMP-005B9A?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-742774?style=flat-square)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-### Additional Analytics Tools
+### `04` — Development & Environment
 
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,linux,kalilinux,arch&perline=7)](https://skillicons.dev)
 
-### Analytics & Statistical Tools
+---
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![EViews](https://img.shields.io/badge/EViews-555555?style=for-the-badge)
-![JMP](https://img.shields.io/badge/JMP-005B9A?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-742774?style=for-the-badge)
+### `05` — Selected Projects
 
+| Project | Description |
+|---|---|
+| Marketing Analytics | Marketing performance, customer insights and analytical reporting. |
+| Census Income Classification | Classification modelling using demographic and socioeconomic data. |
+| Financial & Portfolio Analytics | Portfolio analysis, financial modelling and quantitative methods. |
 
-### Data Science & Analytics
+---
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+### `06` — Currently Exploring
 
-### Operating Systems
+- Advanced statistical modelling
+- Econometrics and time-series analysis
+- Machine learning
+- Computational methods
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+---
 
+### `07` — Find Me
 
-
-CONNECT WITH ME
-
-LinkedIn · GitHub
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
