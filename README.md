@@ -1,16 +1,27 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="Tejas Mahajan — Data Analytics &amp; ML Portfolio" width="100%" />
 
-  <br /><br />
+  <br />
+
+  <a href="https://github.com/tejasmahajan-git">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=700&lines=MBA+Business+Analytics+%40+NMIMS+Bengaluru;Predictive+Modelling+%E2%80%A2+Econometrics+%E2%80%A2+Time+Series;NLP+Transformers+%E2%80%A2+Quant+Finance+%E2%80%A2+Power+BI;Turning+Raw+Data+Into+Decision-Ready+Systems" alt="Typing SVG" />
+  </a>
+
+  <br />
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tejas-mahajan)
   [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://tejasmahajan-git.github.io/tejas-portfolio/)
+  [![Wattly Live](https://img.shields.io/badge/Wattly_Demo-111827?style=for-the-badge&logo=googlechrome&logoColor=34D399)](https://tejasmahajan-git.github.io/Wattly_WebApp/)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejasmahajan-git)
 </div>
 
 <br />
 
 > 2nd Year MBA Student majoring in **Business Analytics** at **NMIMS Bengaluru** — building end-to-end analytical workflows across predictive modelling, econometrics, time-series forecasting, NLP, and executive BI dashboards.
+
+<div align="center">
+  <img src="./assets/pillars.svg" alt="Core Analytics Pillars" width="100%" />
+</div>
 
 ---
 
@@ -79,6 +90,22 @@
   </tr>
 </table>
 
+<details>
+  <summary><b>📊 Expand Full Analytical Methods &amp; Results Matrix</b></summary>
+  <br />
+
+| Project | Dataset / Scope | Primary Methods | Headline Result |
+|---|---|---|---|
+| [Amazon Review Transformer](https://github.com/tejasmahajan-git/amazon-review-transformer) | Amazon product reviews | Fine-tuned DistilBERT | Sentiment & multi-class text classification |
+| [Netflix Customer & Content](https://github.com/tejasmahajan-git/marketing-analytics-rfm-mba) | 10,000 users, ~99,336 sessions | RFM, MBA, K-Means, MDS | Top lift 1.51 (`Music+Western`), `K=4` (`CCC -24.353`) |
+| [Adult Income Classification](https://github.com/tejasmahajan-git/adult-income-predictive-analytics) | UCI Census (70/15/15 split) | Bootstrap Forest (69 trees) | `85.9%` test accuracy, `0.913` AUC |
+| [Brent Crude Oil Forecasting](https://github.com/tejasmahajan-git/crude-oil-price-modelling) | Monthly 1960–2024 (768+ obs) | ADF, ARIMA, `SARIMA(2,1,1)` | `~5.14%` out-of-sample MAPE |
+| [Cybersecurity Threats](https://github.com/tejasmahajan-git/global-cybersecurity-threats-dashboard) | 3,000 incidents (2015–2024) | Power BI + Excel validation | `$151.48B` loss, DDoS (`17.7%`) top vector |
+| [Spotify UX Drivers](https://github.com/tejasmahajan-git/spotify-ux-drivers-analysis) | Primary survey (`n = 100`) | Factor Analysis, OLS, K-Means | 3 factors (`57.0%` var), Engagement `R² = 40.8%` |
+| [Tech & Real GDP Growth](https://github.com/tejasmahajan-git/technology-gdp-growth-analysis) | USA, China, Germany (90 obs) | Panel OLS + nested F-test | `R² = 0.772` (`adj. 0.756`), FDI `+sig`, Patents `-sig` |
+
+</details>
+
 ---
 
 ### `02` — Programming Languages
@@ -119,7 +146,7 @@
 
 ---
 
-### `08` — GitHub Analytics
+### `08` — GitHub Analytics & Activity
 
 <div align="center">
   <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tejasmahajan-git&theme=tokyonight" alt="GitHub Stats" />
@@ -128,6 +155,16 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=tejasmahajan-git&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tejasmahajan-git/tejasmahajan-git/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tejasmahajan-git/tejasmahajan-git/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/tejasmahajan-git/tejasmahajan-git/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 ---
