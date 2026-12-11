@@ -30,9 +30,11 @@ I work with data, build analytical projects, explore statistical methods and occ
 ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
+
 ### `04` — Development & Environment
 
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,linux,kalilinux,arch&perline=7)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,linux,kali,arch&perline=7)](https://skillicons.dev)
+
 
 ---
 
