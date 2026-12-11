@@ -6,7 +6,6 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tejas-mahajan)
   [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://tejasmahajan-git.github.io/tejas-portfolio/)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejasmahajan-git)
-  ![Followers](https://img.shields.io/github/followers/tejasmahajan-git?style=for-the-badge&color=38BDF8&labelColor=0F172A)
 </div>
 
 <br />
@@ -123,8 +122,8 @@
 ### `08` — GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=tejasmahajan-git&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasmahajan-git&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tejasmahajan-git&theme=tokyonight" alt="GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tejasmahajan-git&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
