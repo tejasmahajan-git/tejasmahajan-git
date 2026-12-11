@@ -51,10 +51,21 @@ FEATURED PROJECTS
 
 ### Additional Analytics Tools
 
-- **Statistical Software:** SPSS, EViews, JMP
-- **Visualization:** Power BI, Tableau, Matplotlib, Seaborn
-- **Data Manipulation:** NumPy, Pandas, Power Query
-- **Web Analytics:** Google Analytics
+
+### Analytics & Statistical Tools
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![EViews](https://img.shields.io/badge/EViews-555555?style=for-the-badge)
+![JMP](https://img.shields.io/badge/JMP-005B9A?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-742774?style=for-the-badge)
+
 
 CONNECT WITH ME
 
