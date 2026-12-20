@@ -1,6 +1,6 @@
 # GitHub Profile Kit
 
-A dark graphite / crimson visual system for the `tejasmahajan-git` GitHub profile.
+A dark graphite / deep-blue and icy-blue visual system for the `tejasmahajan-git` GitHub profile.
 
 ## Files
 - `README.md` — profile layout and project links.
@@ -8,7 +8,7 @@ A dark graphite / crimson visual system for the `tejasmahajan-git` GitHub profil
 - `assets/header-*.svg` — section headers.
 - `assets/cards/` — ten project cards.
 - `assets/pillars.svg`, `assets/tech-strip.svg` — skills and methods.
-- `assets/sigils/` — twelve standalone red emblem SVGs, transparent background.
+- `assets/sigils/` — twelve standalone icy-blue emblem SVGs, transparent background.
 - `assets/divider.svg`, `assets/footer.svg` — layout details.
 
 ## Use
@@ -32,4 +32,4 @@ The build script validates the SVG assets. Edit SVG source files directly to cus
 - Ice blue: `#9FE8FF`
 - Midnight blue: `#071A35`
 
-The black / graphite foundation is retained; crimson accents have been replaced with a deep-blue and icy-blue system.
+The black / graphite foundation is retained; blue accents have been replaced with a deep-blue and icy-blue system.
