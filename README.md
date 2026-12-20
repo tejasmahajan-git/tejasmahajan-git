@@ -149,12 +149,12 @@
 ### `08` — GitHub Analytics & Activity
 
 <div align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tejasmahajan-git&theme=tokyonight" alt="GitHub Stats" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tejasmahajan-git&theme=tokyonight" alt="Top Languages" />
+  <img height="175" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+  <img height="175" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=tejasmahajan-git&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <img src="./profile/streak.svg" alt="GitHub Streak" />
 </div>
 
 <br />

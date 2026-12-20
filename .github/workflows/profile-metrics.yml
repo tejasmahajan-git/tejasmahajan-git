@@ -1,0 +1,78 @@
+name: Refresh GitHub profile metrics
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # Daily at 06:17 Asia/Kolkata
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/profile-metrics.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate GitHub summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Kolkata
+          AUTO_PUSH: false
+          THEME: tokyonight
+          ANIMATION: none
+
+      - name: Generate GitHub contribution streak
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          options: user=${{ github.repository_owner }}&theme=dark&background=0d1117&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&hide_border=true&timezone=Asia/Kolkata&disable_animations=true
+          path: profile/streak.svg
+
+      - name: Validate generated metric cards
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s profile-summary-card-output/tokyonight/3-stats.svg
+          test -s profile-summary-card-output/tokyonight/1-repos-per-language.svg
+          test -s profile/streak.svg
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          files = [
+              Path("profile-summary-card-output/tokyonight/3-stats.svg"),
+              Path("profile-summary-card-output/tokyonight/1-repos-per-language.svg"),
+              Path("profile/streak.svg"),
+          ]
+          for file in files:
+              ET.parse(file)
+          print("Validated all three generated GitHub metric SVGs.")
+          PY
+
+      - name: Commit refreshed metrics
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output/tokyonight/3-stats.svg
+          git add profile-summary-card-output/tokyonight/1-repos-per-language.svg
+          git add profile/streak.svg
+          git commit -m "chore: refresh GitHub profile metrics" || exit 0
+          git push origin HEAD:main
