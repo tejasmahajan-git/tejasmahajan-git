@@ -15,6 +15,10 @@
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejasmahajan-git)
 </div>
 
+<!-- LIVE_ACTIVITY_COUNTS -->
+<p align="center"><strong>2026 YTD: 88 contributions · Current streak: 1 day · Longest streak: 2 days</strong></p>
+<!-- END_LIVE_ACTIVITY_COUNTS -->
+
 <br />
 
 > 2nd Year MBA Student majoring in **Business Analytics** at **NMIMS Bengaluru** — building end-to-end analytical workflows across predictive modelling, econometrics, time-series forecasting, NLP, and executive BI dashboards.
@@ -149,12 +153,12 @@
 ### `08` — GitHub Analytics & Activity
 
 <div align="center">
-  <img height="175" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
-  <img height="175" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" />
+  <img height="175" src="./profile/activity-stats.svg" alt="GitHub Stats" />
+  <img height="175" src="./profile/activity-languages.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="./profile/streak.svg" alt="GitHub Streak" />
+  <img src="./profile/activity-streak.svg" alt="GitHub Streak" />
 </div>
 
 <br />

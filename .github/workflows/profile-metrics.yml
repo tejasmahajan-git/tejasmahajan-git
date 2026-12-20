@@ -2,7 +2,7 @@ name: Refresh GitHub profile metrics
 
 on:
   schedule:
-    - cron: "17 0 * * *" # Daily at 06:17 Asia/Kolkata
+    - cron: "47 0 * * *" # 06:17 Asia/Kolkata
   workflow_dispatch:
   push:
     paths:
@@ -42,27 +42,68 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           options: user=${{ github.repository_owner }}&theme=dark&background=0d1117&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&hide_border=true&timezone=Asia/Kolkata&disable_animations=true
-          path: profile/streak.svg
+          path: profile/activity-streak.svg
 
-      - name: Validate generated metric cards
+      - name: Publish cards and current counts
         shell: bash
         run: |
           set -euo pipefail
-          test -s profile-summary-card-output/tokyonight/3-stats.svg
-          test -s profile-summary-card-output/tokyonight/1-repos-per-language.svg
-          test -s profile/streak.svg
+          mkdir -p profile
+          cp profile-summary-card-output/tokyonight/3-stats.svg profile/activity-stats.svg
+          cp profile-summary-card-output/tokyonight/1-repos-per-language.svg profile/activity-languages.svg
+
           python - <<'PY'
+          from datetime import datetime
           from pathlib import Path
+          from zoneinfo import ZoneInfo
+          import re
           import xml.etree.ElementTree as ET
 
+          def metric(svg, marker):
+              section = svg.split("<!-- " + marker + " -->", 1)[1].split("</g>", 1)[0]
+              tag = section.split("<text", 1)[1]
+              value = tag.split(">", 1)[1].split("</text>", 1)[0]
+              value = re.sub("<[^>]+>", "", value).strip()
+              return int(value)
+
+          streak_path = Path("profile/activity-streak.svg")
+          streak = streak_path.read_text(encoding="utf-8")
+          total = metric(streak, "Total Contributions big number")
+          current = metric(streak, "Current Streak big number")
+          longest = metric(streak, "Longest Streak big number")
+          year = datetime.now(ZoneInfo("Asia/Kolkata")).year
+
           files = [
-              Path("profile-summary-card-output/tokyonight/3-stats.svg"),
-              Path("profile-summary-card-output/tokyonight/1-repos-per-language.svg"),
-              Path("profile/streak.svg"),
+              Path("profile/activity-stats.svg"),
+              Path("profile/activity-languages.svg"),
+              streak_path,
           ]
           for file in files:
               ET.parse(file)
-          print("Validated all three generated GitHub metric SVGs.")
+
+          start = "<!-- LIVE_ACTIVITY_COUNTS -->"
+          end = "<!-- END_LIVE_ACTIVITY_COUNTS -->"
+          block = (
+              start + "\\n"
+              + f"<p align=\\"center\\"><strong>{year} YTD: {total} contributions · "
+              + f"Current streak: {current} day{'s' if current != 1 else ''} · "
+              + f"Longest streak: {longest} day{'s' if longest != 1 else ''}</strong></p>"
+              + "\\n" + end
+          )
+
+          readme_path = Path("README.md")
+          readme = readme_path.read_text(encoding="utf-8")
+          if start in readme and end in readme:
+              before, tail = readme.split(start, 1)
+              _, after = tail.split(end, 1)
+              readme = before + block + after
+          else:
+              anchor = "</div>\\n\\n<br />"
+              if anchor not in readme:
+                  raise SystemExit("Could not find the GitHub activity section.")
+              readme = readme.replace(anchor, "</div>\\n\\n" + block + "\\n\\n<br />", 1)
+          readme_path.write_text(readme, encoding="utf-8")
+          print(f"Current {year} contributions: {total}; current streak: {current}; longest streak: {longest}.")
           PY
 
       - name: Commit refreshed metrics
@@ -71,8 +112,6 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output/tokyonight/3-stats.svg
-          git add profile-summary-card-output/tokyonight/1-repos-per-language.svg
-          git add profile/streak.svg
-          git commit -m "chore: refresh GitHub profile metrics" || exit 0
+          git add README.md profile/activity-stats.svg profile/activity-languages.svg profile/activity-streak.svg
+          git commit -m "chore: refresh GitHub analytics and current streak counts" || exit 0
           git push origin HEAD:main
