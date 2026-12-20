@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img">
+<defs>
+<filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+  <feGaussianBlur stdDeviation="7" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="glowS" x="-30%" y="-30%" width="160%" height="160%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="fadeR" x1="0" x2="1">
+  <stop offset="0" stop-color="#ff1f2d"/><stop offset="1" stop-color="#ff1f2d" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="fadeBoth" x1="0" x2="1">
+  <stop offset="0" stop-color="#ff1f2d" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#ff1f2d"/>
+  <stop offset="1" stop-color="#ff1f2d" stop-opacity="0"/>
+</linearGradient>
+
+<radialGradient id="aura" cx="50%" cy="50%" r="50%">
+  <stop offset="0" stop-color="#ff1f2d" stop-opacity=".42"/>
+  <stop offset="1" stop-color="#ff1f2d" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="blobTL" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ff5a2a" stop-opacity=".85"/><stop offset="1" stop-color="#8a0f18" stop-opacity=".1"/>
+</linearGradient>
+<linearGradient id="blobTR" x1="1" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ff1f4d" stop-opacity=".9"/><stop offset=".6" stop-color="#9a0a30" stop-opacity=".55"/><stop offset="1" stop-color="#8a0f18" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="blobB" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7a0a0f" stop-opacity=".95"/><stop offset="1" stop-color="#ff1f2d" stop-opacity=".55"/>
+</linearGradient>
+<linearGradient id="blobP" x1="0" y1="1" x2="1" y2="0">
+  <stop offset="0" stop-color="#6a1b9a" stop-opacity=".65"/><stop offset="1" stop-color="#3a0b5a" stop-opacity=".1"/>
+</linearGradient>
+<linearGradient id="nameG" gradientUnits="userSpaceOnUse" x1="470" y1="0" x2="1190" y2="0">
+  <stop offset="0" stop-color="#ff3a47"/><stop offset=".5" stop-color="#ff1f2d"/><stop offset="1" stop-color="#d1122e"/>
+</linearGradient>
+<linearGradient id="underG" gradientUnits="userSpaceOnUse" x1="497" y1="0" x2="1190" y2="0">
+  <stop offset="0" stop-color="#ff6a74"/><stop offset="1" stop-color="#ff1f4d"/>
+</linearGradient>
+<linearGradient id="scan" x1="0" x2="1">
+  <stop offset="0" stop-color="#ff1f2d" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#ff4d5a" stop-opacity=".18"/>
+  <stop offset="1" stop-color="#ff1f2d" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="frame"><rect width="1280" height="460"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1280" height="460" fill="#07070a"/>
+<polygon points="0,0 170,0 96,84 0,210" fill="url(#blobTL)"/>
+<polygon points="1280,0 960,0 1085,120 1180,215 1280,300" fill="url(#blobTR)"/>
+<polygon points="1280,150 1280,460 1010,460 1100,330 1190,250" fill="url(#blobP)"/>
+<polygon points="360,460 470,424 640,408 800,418 960,396 1120,412 1280,372 1280,460" fill="url(#blobB)"/>
+<polyline points="360,460 470,424 640,408 800,418 960,396 1120,412 1280,372" fill="none" stroke="#ff4d5a" stroke-width="1.5" opacity=".6"/>
+<circle cx="250" cy="228" r="260" fill="url(#aura)"><animate attributeName="opacity" values=".6;1;.6" dur="4s" repeatCount="indefinite"/></circle>
+<polygon points="88.0,96.0 214.0,52.0 352.0,78.0 410.0,196.0 388.0,330.0 262.0,408.0 120.0,372.0 70.0,250.0" fill="#120a0e" stroke="#3a0b10" stroke-width="2"/>
+<polyline points="88.0,96.0 214.0,52.0 352.0,78.0" fill="none" stroke="#ff1f2d" stroke-width="3" opacity=".8"/>
+<g filter="url(#glow)">
+<polygon points="112.0,228.0 178.0,176.0 250.0,156.0 322.0,176.0 388.0,228.0 322.0,280.0 250.0,300.0 178.0,280.0" fill="#ececf1" stroke="#ff1f2d" stroke-width="4" stroke-linejoin="miter"/>
+</g>
+<ellipse cx="250" cy="228" rx="44" ry="60" fill="#ff1f2d"><animate attributeName="ry" values="60;56;60" dur="3s" repeatCount="indefinite"/></ellipse>
+<path d="M250.0,201.5 Q252.1,223.0 276.0,202.0 Q255.0,225.9 266.3,228.0 Q255.0,230.1 259.6,237.6 Q252.1,233.0 250.0,268.8 Q247.9,233.0 240.4,237.6 Q245.0,230.1 233.7,228.0 Q245.0,225.9 224.0,202.0 Q247.9,223.0 250.0,201.5 Z" fill="#07070a"/>
+<circle cx="455" cy="44" r="9" fill="#000" stroke="#ff1f2d" stroke-width="2.5"><animate attributeName="opacity" values="1;.35;1" dur="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="1210" cy="60" r="11" fill="#000" stroke="#ff1f2d" stroke-width="2.5"><animate attributeName="opacity" values="1;.35;1" dur="3.8s" repeatCount="indefinite"/></circle>
+<circle cx="60" cy="400" r="8" fill="#000" stroke="#ff1f2d" stroke-width="2.5"><animate attributeName="opacity" values="1;.35;1" dur="4.6s" repeatCount="indefinite"/></circle>
+<g filter="url(#glow)" opacity=".55"><g fill="none" stroke="url(#nameG)" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="10" ><g transform="translate(470.0,92) scale(0.8)"><path d="M0,5 H50 M25,5 V100" stroke-width="11.25"/></g><g transform="translate(527.6,92) scale(0.8)"><path d="M50,5 H5 V100 H50 M5,52 H42" stroke-width="11.25"/></g><g transform="translate(585.2,92) scale(0.8)"><path d="M10,5 H50 M35,5 V78 L18,98 H2" stroke-width="11.25"/></g><g transform="translate(642.8,92) scale(0.8)"><path d="M0,100 L25,5 L50,100 M10,68 H40" stroke-width="11.25"/></g><g transform="translate(700.4,92) scale(0.8)"><path d="M50,5 H5 V50 H45 V100 H0" stroke-width="11.25"/></g></g><g fill="none" stroke="url(#nameG)" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="10" ><g transform="translate(802.0,92) scale(0.8)"><path d="M3,100 V5 L25,55 L47,5 V100" stroke-width="11.25"/></g><g transform="translate(859.6,92) scale(0.8)"><path d="M0,100 L25,5 L50,100 M10,68 H40" stroke-width="11.25"/></g><g transform="translate(917.2,92) scale(0.8)"><path d="M3,5 V100 M47,5 V100 M3,52 H47" stroke-width="11.25"/></g><g transform="translate(974.8,92) scale(0.8)"><path d="M0,100 L25,5 L50,100 M10,68 H40" stroke-width="11.25"/></g><g transform="translate(1032.4,92) scale(0.8)"><path d="M10,5 H50 M35,5 V78 L18,98 H2" stroke-width="11.25"/></g><g transform="translate(1090.0,92) scale(0.8)"><path d="M0,100 L25,5 L50,100 M10,68 H40" stroke-width="11.25"/></g><g transform="translate(1147.6,92) scale(0.8)"><path d="M3,100 V5 L47,100 V5" stroke-width="11.25"/></g></g></g>
+<g fill="none" stroke="url(#nameG)" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="10" ><g transform="translate(470.0,92) scale(0.8)"><path d="M0,5 H50 M25,5 V100" stroke-width="11.25"/></g><g transform="translate(527.6,92) scale(0.8)"><path d="M50,5 H5 V100 H50 M5,52 H42" stroke-width="11.25"/></g><g transform="translate(585.2,92) scale(0.8)"><path d="M10,5 H50 M35,5 V78 L18,98 H2" stroke-width="11.25"/></g><g transform="translate(642.8,92) scale(0.8)"><path d="M0,100 L25,5 L50,100 M10,68 H40" stroke-width="11.25"/></g><g transform="translate(700.4,92) scale(0.8)"><path d="M50,5 H5 V50 H45 V100 H0" stroke-width="11.25"/></g></g>
+<g fill="none" stroke="url(#nameG)" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="10" ><g transform="translate(802.0,92) scale(0.8)"><path d="M3,100 V5 L25,55 L47,5 V100" stroke-width="11.25"/></g><g transform="translate(859.6,92) scale(0.8)"><path d="M0,100 L25,5 L50,100 M10,68 H40" stroke-width="11.25"/></g><g transform="translate(917.2,92) scale(0.8)"><path d="M3,5 V100 M47,5 V100 M3,52 H47" stroke-width="11.25"/></g><g transform="translate(974.8,92) scale(0.8)"><path d="M0,100 L25,5 L50,100 M10,68 H40" stroke-width="11.25"/></g><g transform="translate(1032.4,92) scale(0.8)"><path d="M10,5 H50 M35,5 V78 L18,98 H2" stroke-width="11.25"/></g><g transform="translate(1090.0,92) scale(0.8)"><path d="M0,100 L25,5 L50,100 M10,68 H40" stroke-width="11.25"/></g><g transform="translate(1147.6,92) scale(0.8)"><path d="M3,100 V5 L47,100 V5" stroke-width="11.25"/></g></g>
+<rect x="470" y="193" width="6" height="6" fill="#ff4d5a"/><rect x="483" y="193" width="6" height="6" fill="#ff4d5a"/>
+<polygon points="497,192 1190,192 1178,200 497,200" fill="url(#underG)"/>
+<polygon points="477.0,232.0 479.0,237.3 484.6,237.5 480.2,241.0 481.7,246.5 477.0,243.4 472.3,246.5 473.8,241.0 469.4,237.5 475.0,237.3" fill="#ff1f2d"/>
+<text x="496" y="246" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="18" fill="#ececef"><tspan fill="#8a0f18">| </tspan>Data Analyst</text>
+<polygon points="477.0,268.0 479.0,273.3 484.6,273.5 480.2,277.0 481.7,282.5 477.0,279.4 472.3,282.5 473.8,277.0 469.4,273.5 475.0,273.3" fill="#ff1f2d"/>
+<text x="496" y="282" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="18" fill="#ececef"><tspan fill="#8a0f18">| </tspan>Predictive Modeller</text>
+<polygon points="837.0,232.0 839.0,237.3 844.6,237.5 840.2,241.0 841.7,246.5 837.0,243.4 832.3,246.5 833.8,241.0 829.4,237.5 835.0,237.3" fill="#ff1f2d"/>
+<text x="856" y="246" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="18" fill="#ececef"><tspan fill="#8a0f18">| </tspan>BI Dashboard Builder</text>
+<polygon points="837.0,268.0 839.0,273.3 844.6,273.5 840.2,277.0 841.7,282.5 837.0,279.4 832.3,282.5 833.8,277.0 829.4,273.5 835.0,273.3" fill="#ff1f2d"/>
+<text x="856" y="282" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="18" fill="#ececef"><tspan fill="#8a0f18">| </tspan>Quant Explorer</text>
+<text x="470" y="338" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="14" letter-spacing="4" fill="#ff4d5a">MBA · BUSINESS ANALYTICS  //  NMIMS BENGALURU</text>
+<rect x="-200" y="-20" width="90" height="500" fill="url(#scan)" transform="skewX(-20)"><animate attributeName="x" from="-200" to="1500" dur="8s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
