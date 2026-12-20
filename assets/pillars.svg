@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170" role="img">
 <defs>
+<linearGradient id="panelG" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#06103f"/><stop offset="1" stop-color="#02030f"/>
+</linearGradient>
 <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
   <feGaussianBlur stdDeviation="7" result="b"/>
   <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -9,68 +12,68 @@
   <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
 </filter>
 <linearGradient id="fadeR" x1="0" x2="1">
-  <stop offset="0" stop-color="#ff1f2d"/><stop offset="1" stop-color="#ff1f2d" stop-opacity="0"/>
+  <stop offset="0" stop-color="#0a2cff"/><stop offset="1" stop-color="#0a2cff" stop-opacity="0"/>
 </linearGradient>
 <linearGradient id="fadeBoth" x1="0" x2="1">
-  <stop offset="0" stop-color="#ff1f2d" stop-opacity="0"/>
-  <stop offset=".5" stop-color="#ff1f2d"/>
-  <stop offset="1" stop-color="#ff1f2d" stop-opacity="0"/>
+  <stop offset="0" stop-color="#0a2cff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#0a2cff"/>
+  <stop offset="1" stop-color="#0a2cff" stop-opacity="0"/>
 </linearGradient>
 </defs>
 <rect width="1280" height="170" fill="none"/>
 <g transform="translate(0,0)">
-<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="#0d0709" stroke="#3a0b10" stroke-width="1.5"/>
-<polyline points="208,0 236,28" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<polyline points="0,142 28,170" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<rect x="0" y="0" width="5" height="142" fill="#ff1f2d"/>
-<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#8a0f18">01</text>
-<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#ff1f2d"/>
-<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ececef">PREDICTIVE MODELLING</text>
-<line x1="24" y1="116" x2="176" y2="116" stroke="#ff1f2d" stroke-width="2" opacity=".6"/>
-<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#8c8c96">Random Forest · ROC / AUC</text>
+<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="url(#panelG)" stroke="#0a1fb8" stroke-width="1.5"/>
+<polyline points="208,0 236,28" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<polyline points="0,142 28,170" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<rect x="0" y="0" width="5" height="142" fill="#0a2cff"/>
+<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#3a50f0">01</text>
+<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#0a2cff"/>
+<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ffffff">PREDICTIVE MODELLING</text>
+<line x1="24" y1="116" x2="176" y2="116" stroke="#0a2cff" stroke-width="2" opacity=".6"/>
+<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#b4bdff">Random Forest · ROC / AUC</text>
 </g>
 <g transform="translate(261,0)">
-<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="#0d0709" stroke="#3a0b10" stroke-width="1.5"/>
-<polyline points="208,0 236,28" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<polyline points="0,142 28,170" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<rect x="0" y="0" width="5" height="142" fill="#ff1f2d"/>
-<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#8a0f18">02</text>
-<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#ff1f2d"/>
-<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ececef">ECONOMETRICS</text>
-<line x1="24" y1="116" x2="176" y2="116" stroke="#ff1f2d" stroke-width="2" opacity=".6"/>
-<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#8c8c96">Panel OLS · Nested F-tests</text>
+<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="url(#panelG)" stroke="#0a1fb8" stroke-width="1.5"/>
+<polyline points="208,0 236,28" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<polyline points="0,142 28,170" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<rect x="0" y="0" width="5" height="142" fill="#0a2cff"/>
+<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#3a50f0">02</text>
+<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#0a2cff"/>
+<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ffffff">ECONOMETRICS</text>
+<line x1="24" y1="116" x2="176" y2="116" stroke="#0a2cff" stroke-width="2" opacity=".6"/>
+<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#b4bdff">Panel OLS · Nested F-tests</text>
 </g>
 <g transform="translate(522,0)">
-<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="#0d0709" stroke="#3a0b10" stroke-width="1.5"/>
-<polyline points="208,0 236,28" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<polyline points="0,142 28,170" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<rect x="0" y="0" width="5" height="142" fill="#ff1f2d"/>
-<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#8a0f18">03</text>
-<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#ff1f2d"/>
-<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ececef">TIME SERIES</text>
-<line x1="24" y1="116" x2="176" y2="116" stroke="#ff1f2d" stroke-width="2" opacity=".6"/>
-<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#8c8c96">ADF · ARIMA · SARIMA</text>
+<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="url(#panelG)" stroke="#0a1fb8" stroke-width="1.5"/>
+<polyline points="208,0 236,28" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<polyline points="0,142 28,170" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<rect x="0" y="0" width="5" height="142" fill="#0a2cff"/>
+<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#3a50f0">03</text>
+<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#0a2cff"/>
+<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ffffff">TIME SERIES</text>
+<line x1="24" y1="116" x2="176" y2="116" stroke="#0a2cff" stroke-width="2" opacity=".6"/>
+<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#b4bdff">ADF · ARIMA · SARIMA</text>
 </g>
 <g transform="translate(783,0)">
-<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="#0d0709" stroke="#3a0b10" stroke-width="1.5"/>
-<polyline points="208,0 236,28" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<polyline points="0,142 28,170" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<rect x="0" y="0" width="5" height="142" fill="#ff1f2d"/>
-<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#8a0f18">04</text>
-<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#ff1f2d"/>
-<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ececef">TRANSFORMER NLP</text>
-<line x1="24" y1="116" x2="176" y2="116" stroke="#ff1f2d" stroke-width="2" opacity=".6"/>
-<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#8c8c96">DistilBERT · Sentiment</text>
+<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="url(#panelG)" stroke="#0a1fb8" stroke-width="1.5"/>
+<polyline points="208,0 236,28" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<polyline points="0,142 28,170" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<rect x="0" y="0" width="5" height="142" fill="#0a2cff"/>
+<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#3a50f0">04</text>
+<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#0a2cff"/>
+<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ffffff">TRANSFORMER NLP</text>
+<line x1="24" y1="116" x2="176" y2="116" stroke="#0a2cff" stroke-width="2" opacity=".6"/>
+<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#b4bdff">DistilBERT · Sentiment</text>
 </g>
 <g transform="translate(1044,0)">
-<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="#0d0709" stroke="#3a0b10" stroke-width="1.5"/>
-<polyline points="208,0 236,28" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<polyline points="0,142 28,170" stroke="#ff1f2d" stroke-width="3" fill="none"/>
-<rect x="0" y="0" width="5" height="142" fill="#ff1f2d"/>
-<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#8a0f18">05</text>
-<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#ff1f2d"/>
-<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ececef">BI DASHBOARDS</text>
-<line x1="24" y1="116" x2="176" y2="116" stroke="#ff1f2d" stroke-width="2" opacity=".6"/>
-<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#8c8c96">Power BI · Excel · Tableau</text>
+<polygon points="0.0,0.0 208.0,0.0 236.0,28.0 236.0,170.0 28.0,170.0 0.0,142.0" fill="url(#panelG)" stroke="#0a1fb8" stroke-width="1.5"/>
+<polyline points="208,0 236,28" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<polyline points="0,142 28,170" stroke="#0a2cff" stroke-width="3" fill="none"/>
+<rect x="0" y="0" width="5" height="142" fill="#0a2cff"/>
+<text x="24" y="52" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="30" font-weight="700" fill="#3a50f0">05</text>
+<polygon points="184.0,19.0 185.3,28.7 195.0,30.0 185.3,31.3 184.0,41.0 182.7,31.3 173.0,30.0 182.7,28.7" fill="#0a2cff"/>
+<text x="24" y="100" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.2" fill="#ffffff">BI DASHBOARDS</text>
+<line x1="24" y1="116" x2="176" y2="116" stroke="#0a2cff" stroke-width="2" opacity=".6"/>
+<text x="24" y="140" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="12" fill="#b4bdff">Power BI · Excel · Tableau</text>
 </g>
 </svg>

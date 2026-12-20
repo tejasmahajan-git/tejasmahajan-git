@@ -14,14 +14,14 @@ CARDS = os.path.join(ASSETS, "cards")
 os.makedirs(CARDS, exist_ok=True)
 
 # ---------- palette ----------
-RED = "#ff1f2d"
-HOT = "#ff4d5a"
-DEEP = "#8a0f18"
-EMBER = "#2a0508"
+RED = "#0a2cff"
+HOT = "#5a78ff"
+DEEP = "#3a50f0"
+EMBER = "#000f5c"
 BG = "#07070a"
-PANEL = "#0d0709"
-INK = "#ececef"
-MUTE = "#8c8c96"
+PANEL = "#04082b"
+INK = "#ffffff"
+MUTE = "#b4bdff"
 MONO = "'Consolas','SFMono-Regular','Courier New',monospace"
 SANS = "'Segoe UI','Helvetica Neue',Arial,sans-serif"
 
@@ -88,6 +88,9 @@ def word(text, x, y, s, stroke, gap, color=RED, extra=""):
 
 
 COMMON_DEFS = f"""
+<linearGradient id="panelG" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#06103f"/><stop offset="1" stop-color="#02030f"/>
+</linearGradient>
 <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
   <feGaussianBlur stdDeviation="7" result="b"/>
   <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -136,26 +139,26 @@ def build_banner(variant="star"):
     W, H = 1280, 460
     defs = COMMON_DEFS + f"""
 <radialGradient id="aura" cx="50%" cy="50%" r="50%">
-  <stop offset="0" stop-color="{RED}" stop-opacity=".42"/>
+  <stop offset="0" stop-color="{RED}" stop-opacity=".65"/>
   <stop offset="1" stop-color="{RED}" stop-opacity="0"/>
 </radialGradient>
 <linearGradient id="blobTL" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="#ff5a2a" stop-opacity=".85"/><stop offset="1" stop-color="{DEEP}" stop-opacity=".1"/>
+  <stop offset="0" stop-color="#1a3cff" stop-opacity=".85"/><stop offset="1" stop-color="{DEEP}" stop-opacity=".1"/>
 </linearGradient>
 <linearGradient id="blobTR" x1="1" y1="0" x2="0" y2="1">
-  <stop offset="0" stop-color="#ff1f4d" stop-opacity=".9"/><stop offset=".6" stop-color="#9a0a30" stop-opacity=".55"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/>
+  <stop offset="0" stop-color="#2a4cff" stop-opacity=".9"/><stop offset=".6" stop-color="#0a1fb8" stop-opacity=".55"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/>
 </linearGradient>
 <linearGradient id="blobB" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="#7a0a0f" stop-opacity=".95"/><stop offset="1" stop-color="{RED}" stop-opacity=".55"/>
+  <stop offset="0" stop-color="#0a1fb8" stop-opacity=".95"/><stop offset="1" stop-color="{RED}" stop-opacity=".55"/>
 </linearGradient>
 <linearGradient id="blobP" x1="0" y1="1" x2="1" y2="0">
-  <stop offset="0" stop-color="#6a1b9a" stop-opacity=".65"/><stop offset="1" stop-color="#3a0b5a" stop-opacity=".1"/>
+  <stop offset="0" stop-color="#0a2cff" stop-opacity=".65"/><stop offset="1" stop-color="#000a80" stop-opacity=".1"/>
 </linearGradient>
 <linearGradient id="nameG" gradientUnits="userSpaceOnUse" x1="470" y1="0" x2="1190" y2="0">
-  <stop offset="0" stop-color="#ff3a47"/><stop offset=".5" stop-color="{RED}"/><stop offset="1" stop-color="#d1122e"/>
+  <stop offset="0" stop-color="#2a4cff"/><stop offset=".5" stop-color="{RED}"/><stop offset="1" stop-color="#0a2cff"/>
 </linearGradient>
 <linearGradient id="underG" gradientUnits="userSpaceOnUse" x1="497" y1="0" x2="1190" y2="0">
-  <stop offset="0" stop-color="#ff6a74"/><stop offset="1" stop-color="#ff1f4d"/>
+  <stop offset="0" stop-color="#5a78ff"/><stop offset="1" stop-color="#2a4cff"/>
 </linearGradient>
 <linearGradient id="scan" x1="0" x2="1">
   <stop offset="0" stop-color="{RED}" stop-opacity="0"/>
@@ -171,20 +174,20 @@ def build_banner(variant="star"):
     p = ['<g clip-path="url(#frame)">']
     p.append(f'<rect width="{W}" height="{H}" fill="{BG}"/>')
     # angular gradient blobs (Joshith-style corners)
-    p.append('<polygon points="0,0 170,0 96,84 0,210" fill="url(#blobTL)"/>')
-    p.append('<polygon points="1280,0 960,0 1085,120 1180,215 1280,300" fill="url(#blobTR)"/>')
+    p.append('<polygon points="0,0 320,0 200,120 0,320" fill="url(#blobTL)"/>')
+    p.append('<polygon points="1280,0 880,0 1040,150 1170,270 1280,400" fill="url(#blobTR)"/>')
     p.append('<polygon points="1280,150 1280,460 1010,460 1100,330 1190,250" fill="url(#blobP)"/>')
-    p.append('<polygon points="360,460 470,424 640,408 800,418 960,396 1120,412 1280,372 1280,460" fill="url(#blobB)"/>')
-    p.append(f'<polyline points="360,460 470,424 640,408 800,418 960,396 1120,412 1280,372" fill="none" stroke="{HOT}" stroke-width="1.5" opacity=".6"/>')
+    p.append('<polygon points="330,460 470,392 640,366 800,380 960,350 1120,372 1280,330 1280,460" fill="url(#blobB)"/>')
+    p.append(f'<polyline points="330,460 470,392 640,366 800,380 960,350 1120,372 1280,330" fill="none" stroke="{HOT}" stroke-width="1.5" opacity=".6"/>')
     # emblem plate + aura
-    p.append(f'<circle cx="{cx}" cy="{cy}" r="260" fill="url(#aura)"><animate attributeName="opacity" values=".6;1;.6" dur="4s" repeatCount="indefinite"/></circle>')
-    p.append(f'<polygon points="{pts(plate)}" fill="#120a0e" stroke="#3a0b10" stroke-width="2"/>')
+    p.append(f'<circle cx="{cx}" cy="{cy}" r="300" fill="url(#aura)"><animate attributeName="opacity" values=".6;1;.6" dur="4s" repeatCount="indefinite"/></circle>')
+    p.append(f'<polygon points="{pts(plate)}" fill="#030a45" stroke="#0a1fb8" stroke-width="2"/>')
     p.append(f'<polyline points="{pts(plate[:3])}" fill="none" stroke="{RED}" stroke-width="3" opacity=".8"/>')
     if variant == "star":
         p.append('<g filter="url(#glow)">')
         p.append(sigil(cx, cy, 1.2, ctrl=9, extra=f'fill="{RED}"'))
         p.append("</g>")
-        p.append(sigil(cx, cy, 0.5, ctrl=6, extra='fill="#1a0306"'))
+        p.append(sigil(cx, cy, 0.5, ctrl=6, extra='fill="#00020f"'))
     else:
         almond = [(112, 228), (178, 176), (250, 156), (322, 176), (388, 228), (322, 280), (250, 300), (178, 280)]
         p.append('<g filter="url(#glow)">')
@@ -245,7 +248,7 @@ def build_pillars():
         x = i * (cw + gap)
         title = f"{t1} {t2}".strip()
         parts.append(f'<g transform="translate({x},0)">')
-        parts.append(f'<polygon points="{pts(clipped(cw, H, c))}" fill="{PANEL}" stroke="#3a0b10" stroke-width="1.5"/>')
+        parts.append(f'<polygon points="{pts(clipped(cw, H, c))}" fill="url(#panelG)" stroke="#0a1fb8" stroke-width="1.5"/>')
         parts.append(f'<polyline points="{cw - c},0 {cw},{c}" stroke="{RED}" stroke-width="3" fill="none"/>')
         parts.append(f'<polyline points="0,{H - c} {c},{H}" stroke="{RED}" stroke-width="3" fill="none"/>')
         parts.append(f'<rect x="0" y="0" width="5" height="{H - c}" fill="{RED}"/>')
@@ -276,7 +279,7 @@ def build_headers():
     for name, num, title in HEADERS:
         parts = [
             f'<polygon points="0,6 130,6 106,58 0,58" fill="{RED}"/>',
-            f'<text x="20" y="46" font-family="{MONO}" font-size="34" font-weight="800" fill="#000">{num}</text>',
+            f'<text x="20" y="46" font-family="{MONO}" font-size="34" font-weight="800" fill="#ffffff">{num}</text>',
             f'<text x="150" y="44" font-family="{SANS}" font-size="28" font-weight="800" letter-spacing="5" fill="{INK}">{escape(title)}</text>',
             f'<rect x="0" y="62" width="1280" height="2" fill="url(#fadeR)" opacity=".8"/>',
             f'<polygon points="0,60 230,60 218,66 0,66" fill="{RED}"/>',
@@ -302,7 +305,7 @@ def build_footer():
     jag = [(0, 60), (110, 40), (200, 72), (330, 34), (440, 70), (560, 30), (680, 66),
            (800, 28), (920, 68), (1040, 36), (1160, 70), (1280, 42)]
     parts = [
-        f'<polygon points="0,190 {pts(jag)} 1280,190" fill="#12050a"/>',
+        f'<polygon points="0,190 {pts(jag)} 1280,190" fill="#00041a"/>',
         f'<polyline points="{pts(jag)}" fill="none" stroke="{RED}" stroke-width="2" opacity=".75"/>',
         f'<g filter="url(#glowS)">{star(300, 118, 18, extra=f"fill=\"{RED}\"")}{star(980, 118, 18, extra=f"fill=\"{RED}\"")}</g>',
         f'<text x="640" y="128" text-anchor="middle" font-family="{MONO}" font-size="28" font-weight="800" letter-spacing="9" fill="{INK}">NO MAGIC. JUST MODELS.</text>',
@@ -352,7 +355,7 @@ def build_cards():
     W, H, c = 620, 220, 28
     for i, (slug, title, d1, d2, metric, label, tags) in enumerate(PROJECTS, start=1):
         parts = [
-            f'<polygon points="{pts(clipped(W, H, c))}" fill="{PANEL}" stroke="#3a0b10" stroke-width="1.5"/>',
+            f'<polygon points="{pts(clipped(W, H, c))}" fill="url(#panelG)" stroke="#0a1fb8" stroke-width="1.5"/>',
             f'<rect x="0" y="0" width="6" height="{H - c}" fill="{RED}"/>',
             f'<polyline points="{W - c},0 {W},{c}" stroke="{RED}" stroke-width="3" fill="none"/>',
             f'<polyline points="0,{H - c} {c},{H}" stroke="{RED}" stroke-width="3" fill="none"/>',
@@ -360,8 +363,8 @@ def build_cards():
             f'<text x="30" y="48" font-family="{SANS}" font-size="22" font-weight="800" letter-spacing=".5" fill="{INK}">{escape(title)}</text>',
             f'<text x="30" y="80" font-family="{SANS}" font-size="14.5" fill="{MUTE}">{escape(d1)}</text>',
             f'<text x="30" y="102" font-family="{SANS}" font-size="14.5" fill="{MUTE}">{escape(d2)}</text>',
-            f'<line x1="30" y1="126" x2="{W - 30}" y2="126" stroke="#2a0b10" stroke-width="1.5"/>',
-            f'<g filter="url(#glowS)"><text x="30" y="170" font-family="{MONO}" font-size="38" font-weight="800" fill="{RED}">{escape(metric)}</text></g>',
+            f'<line x1="30" y1="126" x2="{W - 30}" y2="126" stroke="#0a1a80" stroke-width="1.5"/>',
+            f'<g filter="url(#glowS)"><text x="30" y="170" font-family="{MONO}" font-size="38" font-weight="800" fill="#3d5bff">{escape(metric)}</text></g>',
             f'<text x="30" y="195" font-family="{MONO}" font-size="12" letter-spacing="2" fill="{MUTE}">{escape(label)}</text>',
             f'<text x="{W - 30}" y="195" text-anchor="end" font-family="{MONO}" font-size="11" letter-spacing="1" fill="{DEEP}">{escape(tags)}</text>',
         ]
@@ -383,7 +386,7 @@ def build_tech_strip():
         x = i * step
         return (
             f'<g transform="translate({x},18)">'
-            f'<polygon points="{pts(clipped(tw, th, c))}" fill="{PANEL}" stroke="#3a0b10" stroke-width="1.5"/>'
+            f'<polygon points="{pts(clipped(tw, th, c))}" fill="url(#panelG)" stroke="#0a1fb8" stroke-width="1.5"/>'
             f'<polyline points="{tw - c},0 {tw},{c}" stroke="{RED}" stroke-width="2.5" fill="none"/>'
             f'<text x="{tw / 2}" y="{th / 2 + 5}" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" letter-spacing="2" fill="{INK}">{escape(name)}</text>'
             f'</g>'
