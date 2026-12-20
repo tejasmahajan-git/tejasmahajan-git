@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Tejas Mahajan — Business Analytics" />
+<img src="././assets/banner.png" width="100%" alt="Tejas Mahajan — Business Analytics" />
 
 <br />
 
@@ -11,36 +11,36 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="././assets/divider.png" width="100%" alt="" />
 
 > MBA student majoring in **Business Analytics at NMIMS Bengaluru**, building analytical workflows across predictive modelling, econometrics, time-series forecasting, NLP, and business intelligence.
 
-<img src="./assets/pillars.svg" width="100%" alt="Core analytics areas" />
+<img src="././assets/pillars.png" width="100%" alt="Core analytics areas" />
 
 <br />
 
-<img src="./assets/header-projects.svg" width="100%" alt="Selected work" />
+<img src="././assets/header-projects.png" width="100%" alt="Selected work" />
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/amazon-review-transformer"><img src="./assets/cards/card-01-amazon-review-transformer.svg" width="100%" alt="Amazon Review Transformer" /></a></td>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/marketing-analytics-rfm-mba"><img src="./assets/cards/card-02-netflix-analytics.svg" width="100%" alt="Customer and Content Analytics" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/amazon-review-transformer"><img src="././assets/cards/card-01-amazon-review-transformer.png" width="100%" alt="Amazon Review Transformer" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/marketing-analytics-rfm-mba"><img src="././assets/cards/card-02-netflix-analytics.png" width="100%" alt="Customer and Content Analytics" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/adult-income-predictive-analytics"><img src="./assets/cards/card-03-adult-income.svg" width="100%" alt="Adult Income Predictive Analytics" /></a></td>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/crude-oil-price-modelling"><img src="./assets/cards/card-04-brent-crude.svg" width="100%" alt="Brent Crude Oil Modelling" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/adult-income-predictive-analytics"><img src="././assets/cards/card-03-adult-income.png" width="100%" alt="Adult Income Predictive Analytics" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/crude-oil-price-modelling"><img src="././assets/cards/card-04-brent-crude.png" width="100%" alt="Brent Crude Oil Modelling" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/global-cybersecurity-threats-dashboard"><img src="./assets/cards/card-05-cyber-dashboard.svg" width="100%" alt="Cybersecurity Threats Dashboard" /></a></td>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/spotify-ux-drivers-analysis"><img src="./assets/cards/card-06-spotify-ux.svg" width="100%" alt="Spotify UX Drivers Analysis" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/global-cybersecurity-threats-dashboard"><img src="././assets/cards/card-05-cyber-dashboard.png" width="100%" alt="Cybersecurity Threats Dashboard" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/spotify-ux-drivers-analysis"><img src="././assets/cards/card-06-spotify-ux.png" width="100%" alt="Spotify UX Drivers Analysis" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/technology-gdp-growth-analysis"><img src="./assets/cards/card-07-tech-gdp.svg" width="100%" alt="Technology and GDP Growth" /></a></td>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/Crypto_Trading_Model"><img src="./assets/cards/card-08-crypto-trading.svg" width="100%" alt="Crypto Trading Analyzer" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/technology-gdp-growth-analysis"><img src="././assets/cards/card-07-tech-gdp.png" width="100%" alt="Technology and GDP Growth" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/Crypto_Trading_Model"><img src="././assets/cards/card-08-crypto-trading.png" width="100%" alt="Crypto Trading Analyzer" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/Wattly_WebApp"><img src="./assets/cards/card-09-wattly.svg" width="100%" alt="Wattly" /></a></td>
-<td width="50%"><a href="https://github.com/tejasmahajan-git/Python_Automation_Engine"><img src="./assets/cards/card-10-python-automation.svg" width="100%" alt="Python Automation Engine" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/Wattly_WebApp"><img src="././assets/cards/card-09-wattly.png" width="100%" alt="Wattly" /></a></td>
+<td width="50%"><a href="https://github.com/tejasmahajan-git/Python_Automation_Engine"><img src="././assets/cards/card-10-python-automation.png" width="100%" alt="Python Automation Engine" /></a></td>
 </tr>
 </table>
 
@@ -61,9 +61,9 @@
 
 <br />
 
-<img src="./assets/header-arsenal.svg" width="100%" alt="Tools and methods" />
+<img src="././assets/header-arsenal.png" width="100%" alt="Tools and methods" />
 
-<img src="./assets/tech-strip.svg" width="100%" alt="Core toolkit and methods" />
+<img src="././assets/tech-strip.png" width="100%" alt="Core toolkit and methods" />
 
 <table>
 <tr>
@@ -96,11 +96,11 @@
 
 <br />
 
-<img src="./assets/header-stats.svg" width="100%" alt="GitHub activity" />
+<img src="././assets/header-stats.png" width="100%" alt="GitHub activity" />
 
 <div align="center">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=tejasmahajan-git&show_icons=true&hide_border=true&bg_color=08090D&title_color=9FE8FF&text_color=F2F1F3&icon_color=9FE8FF&ring_color=9FE8FF&custom_title=GitHub+Overview" alt="GitHub overview" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasmahajan-git&layout=compact&hide_border=true&bg_color=08090D&title_color=9FE8FF&text_color=F2F1F3&langs_count=6&custom_title=Most+Used+Languages" alt="Most used languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=tejasmahajan-git&show_icons=true&hide_border=true&bg_color=08090D&title_color=F21D35&text_color=F2F1F3&icon_color=F21D35&ring_color=F21D35&custom_title=GitHub+Overview" alt="GitHub overview" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasmahajan-git&layout=compact&hide_border=true&bg_color=08090D&title_color=F21D35&text_color=F2F1F3&langs_count=6&custom_title=Most+Used+Languages" alt="Most used languages" />
 </div>
 
 <div align="center">
@@ -117,7 +117,7 @@
 
 <br />
 
-<img src="./assets/header-connect.svg" width="100%" alt="Current focus" />
+<img src="././assets/header-connect.png" width="100%" alt="Current focus" />
 
 - Advanced statistical and predictive modelling
 - Econometrics and time-series forecasting
@@ -132,4 +132,4 @@
 
 </div>
 
-<img src="./assets/footer.svg" width="100%" alt="Built with curiosity. Tested with data." />
+<img src="././assets/footer.png" width="100%" alt="Built with curiosity. Tested with data." />
