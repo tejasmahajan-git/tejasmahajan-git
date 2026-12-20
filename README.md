@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Tejas Mahajan — Data Analytics &amp; ML Portfolio" width="100%" />
+  <img src="./assets-blue/banner.svg" alt="Tejas Mahajan — Data Analytics &amp; ML Portfolio" width="100%" />
 
   <a href="https://github.com/tejasmahajan-git">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=3d5bff&center=true&vCenter=true&width=700&lines=MBA+Business+Analytics+%40+NMIMS+Bengaluru;Predictive+Modelling+%E2%80%A2+Econometrics+%E2%80%A2+Time+Series;NLP+Transformers+%E2%80%A2+Quant+Finance+%E2%80%A2+Power+BI;Turning+Raw+Data+Into+Decision-Ready+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=3d5bff&v=20261220&center=true&vCenter=true&width=700&lines=MBA+Business+Analytics+%40+NMIMS+Bengaluru;Predictive+Modelling+%E2%80%A2+Econometrics+%E2%80%A2+Time+Series;NLP+Transformers+%E2%80%A2+Quant+Finance+%E2%80%A2+Power+BI;Turning+Raw+Data+Into+Decision-Ready+Systems" alt="Typing SVG" />
   </a>
 
   <br /><br />
@@ -15,38 +15,38 @@
   <img src="https://komarev.com/ghpvc/?username=tejasmahajan-git&label=PROFILE+VIEWS&color=0a1fb8&labelColor=0a2cff&style=flat-square" alt="Profile views" />
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets-blue/divider.svg" width="100%" alt="" />
 
 > 2nd Year MBA Student majoring in **Business Analytics** at **NMIMS Bengaluru** — building end-to-end analytical workflows across predictive modelling, econometrics, time-series forecasting, NLP, and executive BI dashboards.
 
-<img src="./assets/pillars.svg" width="100%" alt="Core Analytics Pillars" />
+<img src="./assets-blue/pillars.svg" width="100%" alt="Core Analytics Pillars" />
 
 <br />
 
-<img src="./assets/header-projects.svg" width="100%" alt="01 — Featured Projects" />
+<img src="./assets-blue/header-projects.svg" width="100%" alt="01 — Featured Projects" />
 
 <br />
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/amazon-review-transformer"><img src="./assets/cards/card-01-amazon-review-transformer.svg" width="100%" alt="Amazon Review Transformer" /></a></td>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/marketing-analytics-rfm-mba"><img src="./assets/cards/card-02-netflix-analytics.svg" width="100%" alt="Netflix Customer and Content Analytics" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/amazon-review-transformer"><img src="./assets-blue/cards/card-01-amazon-review-transformer.svg" width="100%" alt="Amazon Review Transformer" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/marketing-analytics-rfm-mba"><img src="./assets-blue/cards/card-02-netflix-analytics.svg" width="100%" alt="Netflix Customer and Content Analytics" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/adult-income-predictive-analytics"><img src="./assets/cards/card-03-adult-income.svg" width="100%" alt="Adult Income Predictive Analytics" /></a></td>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/crude-oil-price-modelling"><img src="./assets/cards/card-04-brent-crude.svg" width="100%" alt="Brent Crude Oil Price Modelling" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/adult-income-predictive-analytics"><img src="./assets-blue/cards/card-03-adult-income.svg" width="100%" alt="Adult Income Predictive Analytics" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/crude-oil-price-modelling"><img src="./assets-blue/cards/card-04-brent-crude.svg" width="100%" alt="Brent Crude Oil Price Modelling" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/global-cybersecurity-threats-dashboard"><img src="./assets/cards/card-05-cyber-dashboard.svg" width="100%" alt="Global Cybersecurity Threats Dashboard" /></a></td>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/spotify-ux-drivers-analysis"><img src="./assets/cards/card-06-spotify-ux.svg" width="100%" alt="Spotify UX Drivers Analysis" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/global-cybersecurity-threats-dashboard"><img src="./assets-blue/cards/card-05-cyber-dashboard.svg" width="100%" alt="Global Cybersecurity Threats Dashboard" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/spotify-ux-drivers-analysis"><img src="./assets-blue/cards/card-06-spotify-ux.svg" width="100%" alt="Spotify UX Drivers Analysis" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/technology-gdp-growth-analysis"><img src="./assets/cards/card-07-tech-gdp.svg" width="100%" alt="Technology and Real GDP Growth" /></a></td>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/Crypto_Trading_Model"><img src="./assets/cards/card-08-crypto-trading.svg" width="100%" alt="Crypto Trading Analyzer" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/technology-gdp-growth-analysis"><img src="./assets-blue/cards/card-07-tech-gdp.svg" width="100%" alt="Technology and Real GDP Growth" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/Crypto_Trading_Model"><img src="./assets-blue/cards/card-08-crypto-trading.svg" width="100%" alt="Crypto Trading Analyzer" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/Wattly_WebApp"><img src="./assets/cards/card-09-wattly.svg" width="100%" alt="Wattly Marketplace and SEO Inspector" /></a></td>
-    <td width="50%"><a href="https://github.com/tejasmahajan-git/Python_Automation_Engine"><img src="./assets/cards/card-10-python-automation.svg" width="100%" alt="Python Automation Engine" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/Wattly_WebApp"><img src="./assets-blue/cards/card-09-wattly.svg" width="100%" alt="Wattly Marketplace and SEO Inspector" /></a></td>
+    <td width="50%"><a href="https://github.com/tejasmahajan-git/Python_Automation_Engine"><img src="./assets-blue/cards/card-10-python-automation.svg" width="100%" alt="Python Automation Engine" /></a></td>
   </tr>
 </table>
 
@@ -68,9 +68,9 @@
 
 <br />
 
-<img src="./assets/header-arsenal.svg" width="100%" alt="02 — Skill Arsenal" />
+<img src="./assets-blue/header-arsenal.svg" width="100%" alt="02 — Skill Arsenal" />
 
-<img src="./assets/tech-strip.svg" width="100%" alt="Tech stack" />
+<img src="./assets-blue/tech-strip.svg" width="100%" alt="Tech stack" />
 
 <br />
 
@@ -118,7 +118,7 @@
 
 <br />
 
-<img src="./assets/header-stats.svg" width="100%" alt="03 — Battle Stats" />
+<img src="./assets-blue/header-stats.svg" width="100%" alt="03 — Battle Stats" />
 
 <br />
 
@@ -143,7 +143,7 @@
 
 <br />
 
-<img src="./assets/header-connect.svg" width="100%" alt="04 — Currently Exploring and Connect" />
+<img src="./assets-blue/header-connect.svg" width="100%" alt="04 — Currently Exploring and Connect" />
 
 <br />
 
@@ -162,4 +162,4 @@
 
 </div>
 
-<img src="./assets/footer.svg" width="100%" alt="No magic. Just models." />
+<img src="./assets-blue/footer.svg" width="100%" alt="No magic. Just models." />
