@@ -99,8 +99,8 @@
 <img src="./assets/header-stats.svg" width="100%" alt="GitHub activity" />
 
 <div align="center">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=tejasmahajan-git&show_icons=true&hide_border=true&bg_color=08090D&title_color=F21D35&text_color=F2F1F3&icon_color=F21D35&ring_color=F21D35&custom_title=GitHub+Overview" alt="GitHub overview" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasmahajan-git&layout=compact&hide_border=true&bg_color=08090D&title_color=F21D35&text_color=F2F1F3&langs_count=6&custom_title=Most+Used+Languages" alt="Most used languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=tejasmahajan-git&show_icons=true&hide_border=true&bg_color=08090D&title_color=9FE8FF&text_color=F2F1F3&icon_color=9FE8FF&ring_color=9FE8FF&custom_title=GitHub+Overview" alt="GitHub overview" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasmahajan-git&layout=compact&hide_border=true&bg_color=08090D&title_color=9FE8FF&text_color=F2F1F3&langs_count=6&custom_title=Most+Used+Languages" alt="Most used languages" />
 </div>
 
 <div align="center">
