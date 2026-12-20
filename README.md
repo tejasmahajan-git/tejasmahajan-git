@@ -2,17 +2,17 @@
   <img src="./assets/banner.svg" alt="Tejas Mahajan — Data Analytics &amp; ML Portfolio" width="100%" />
 
   <a href="https://github.com/tejasmahajan-git">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=FF1F2D&center=true&vCenter=true&width=700&lines=MBA+Business+Analytics+%40+NMIMS+Bengaluru;Predictive+Modelling+%E2%80%A2+Econometrics+%E2%80%A2+Time+Series;NLP+Transformers+%E2%80%A2+Quant+Finance+%E2%80%A2+Power+BI;Turning+Raw+Data+Into+Decision-Ready+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=3d5bff&center=true&vCenter=true&width=700&lines=MBA+Business+Analytics+%40+NMIMS+Bengaluru;Predictive+Modelling+%E2%80%A2+Econometrics+%E2%80%A2+Time+Series;NLP+Transformers+%E2%80%A2+Quant+Finance+%E2%80%A2+Power+BI;Turning+Raw+Data+Into+Decision-Ready+Systems" alt="Typing SVG" />
   </a>
 
   <br /><br />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0c?style=for-the-badge&logo=linkedin&logoColor=ff1f2d&labelColor=0a0a0c&color=1a0508)](https://www.linkedin.com/in/tejas-mahajan-338060272/)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0c?style=for-the-badge&logo=googlechrome&logoColor=ff1f2d&labelColor=0a0a0c&color=1a0508)](https://tejasmahajan-git.github.io/tejas-portfolio/)
-  [![Wattly Live](https://img.shields.io/badge/Wattly_Demo-0a0a0c?style=for-the-badge&logo=googlechrome&logoColor=ff1f2d&labelColor=0a0a0c&color=1a0508)](https://tejasmahajan-git.github.io/Wattly_WebApp/)
-  [![GitHub](https://img.shields.io/badge/GitHub-0a0a0c?style=for-the-badge&logo=github&logoColor=ff1f2d&labelColor=0a0a0c&color=1a0508)](https://github.com/tejasmahajan-git)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a2cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a2cff&color=0a2cff)](https://www.linkedin.com/in/tejas-mahajan-338060272/)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-0a2cff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a2cff&color=0a2cff)](https://tejasmahajan-git.github.io/tejas-portfolio/)
+  [![Wattly Live](https://img.shields.io/badge/Wattly_Demo-0a2cff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a2cff&color=0a2cff)](https://tejasmahajan-git.github.io/Wattly_WebApp/)
+  [![GitHub](https://img.shields.io/badge/GitHub-0a2cff?style=for-the-badge&logo=github&logoColor=white&labelColor=0a2cff&color=0a2cff)](https://github.com/tejasmahajan-git)
 
-  <img src="https://komarev.com/ghpvc/?username=tejasmahajan-git&label=PROFILE+VIEWS&color=b3121f&labelColor=0a0a0c&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=tejasmahajan-git&label=PROFILE+VIEWS&color=0a1fb8&labelColor=0a2cff&style=flat-square" alt="Profile views" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -96,22 +96,22 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://img.shields.io/badge/NumPy-0a0a0c?style=flat-square&logo=numpy&logoColor=ff1f2d" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Pandas-0a0a0c?style=flat-square&logo=pandas&logoColor=ff1f2d" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Scikit--learn-0a0a0c?style=flat-square&logo=scikitlearn&logoColor=ff1f2d" alt="Scikit-learn" />
-      <img src="https://img.shields.io/badge/PyTorch-0a0a0c?style=flat-square&logo=pytorch&logoColor=ff1f2d" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/Matplotlib-0a0a0c?style=flat-square&labelColor=0a0a0c" alt="Matplotlib" />
-      <img src="https://img.shields.io/badge/Seaborn-0a0a0c?style=flat-square&labelColor=0a0a0c" alt="Seaborn" />
+      <img src="https://img.shields.io/badge/NumPy-0a2cff?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Pandas-0a2cff?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/Scikit--learn-0a2cff?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+      <img src="https://img.shields.io/badge/PyTorch-0a2cff?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/Matplotlib-0a2cff?style=flat-square&labelColor=0a2cff" alt="Matplotlib" />
+      <img src="https://img.shields.io/badge/Seaborn-0a2cff?style=flat-square&labelColor=0a2cff" alt="Seaborn" />
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Power_BI-0a0a0c?style=flat-square&logo=powerbi&logoColor=ff1f2d" alt="Power BI" />
-      <img src="https://img.shields.io/badge/Tableau-0a0a0c?style=flat-square&logo=tableau&logoColor=ff1f2d" alt="Tableau" />
-      <img src="https://img.shields.io/badge/Power_Query-0a0a0c?style=flat-square" alt="Power Query" />
-      <img src="https://img.shields.io/badge/Excel-0a0a0c?style=flat-square&logo=microsoftexcel&logoColor=ff1f2d" alt="Excel" />
-      <img src="https://img.shields.io/badge/SPSS-0a0a0c?style=flat-square&logo=ibm&logoColor=ff1f2d" alt="SPSS" />
-      <img src="https://img.shields.io/badge/EViews-0a0a0c?style=flat-square" alt="EViews" />
-      <img src="https://img.shields.io/badge/JMP-0a0a0c?style=flat-square" alt="JMP" />
-      <img src="https://img.shields.io/badge/Google_Analytics-0a0a0c?style=flat-square&logo=googleanalytics&logoColor=ff1f2d" alt="Google Analytics" />
+      <img src="https://img.shields.io/badge/Power_BI-0a2cff?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
+      <img src="https://img.shields.io/badge/Tableau-0a2cff?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
+      <img src="https://img.shields.io/badge/Power_Query-0a2cff?style=flat-square" alt="Power Query" />
+      <img src="https://img.shields.io/badge/Excel-0a2cff?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+      <img src="https://img.shields.io/badge/SPSS-0a2cff?style=flat-square&logo=ibm&logoColor=white" alt="SPSS" />
+      <img src="https://img.shields.io/badge/EViews-0a2cff?style=flat-square" alt="EViews" />
+      <img src="https://img.shields.io/badge/JMP-0a2cff?style=flat-square" alt="JMP" />
+      <img src="https://img.shields.io/badge/Google_Analytics-0a2cff?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics" />
     </td>
   </tr>
 </table>
@@ -123,12 +123,12 @@
 <br />
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=tejasmahajan-git&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=ff1f2d&text_color=d4d4d8&icon_color=ff1f2d&ring_color=ff1f2d&custom_title=Battle+Stats" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasmahajan-git&layout=compact&hide_border=true&bg_color=0a0a0c&title_color=ff1f2d&text_color=d4d4d8&langs_count=6&custom_title=Weapons+of+Choice" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=tejasmahajan-git&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=3d5bff&text_color=f0f4ff&icon_color=3d5bff&ring_color=3d5bff&custom_title=Battle+Stats" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasmahajan-git&layout=compact&hide_border=true&bg_color=0a0a0c&title_color=3d5bff&text_color=f0f4ff&langs_count=6&custom_title=Weapons+of+Choice" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=tejasmahajan-git&hide_border=true&background=0a0a0c&ring=ff1f2d&fire=ff4d5a&currStreakNum=ffffff&currStreakLabel=ff1f2d&sideNums=ffffff&sideLabels=ff4d5a&dates=8c8c96" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=tejasmahajan-git&hide_border=true&background=0a0a0c&ring=3d5bff&fire=5a78ff&currStreakNum=ffffff&currStreakLabel=3d5bff&sideNums=ffffff&sideLabels=5a78ff&dates=b4bdff" alt="GitHub Streak" />
 </div>
 
 <br />
@@ -156,9 +156,9 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0c?style=flat-square&logo=linkedin&logoColor=ff1f2d)](https://www.linkedin.com/in/tejas-mahajan-338060272/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0c?style=flat-square&logo=googlechrome&logoColor=ff1f2d)](https://tejasmahajan-git.github.io/tejas-portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-0a0a0c?style=flat-square&logo=github&logoColor=ff1f2d)](https://github.com/tejasmahajan-git)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a2cff?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejas-mahajan-338060272/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a2cff?style=flat-square&logo=googlechrome&logoColor=white)](https://tejasmahajan-git.github.io/tejas-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-0a2cff?style=flat-square&logo=github&logoColor=white)](https://github.com/tejasmahajan-git)
 
 </div>
 
