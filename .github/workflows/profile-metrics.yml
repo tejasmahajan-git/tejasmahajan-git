@@ -83,27 +83,22 @@ jobs:
 
           start = "<!-- LIVE_ACTIVITY_COUNTS -->"
           end = "<!-- END_LIVE_ACTIVITY_COUNTS -->"
-          block = (
-              start + "\\n"
-              + f"<p align=\\"center\\"><strong>{year} YTD: {total} contributions · "
-              + f"Current streak: {current} day{'s' if current != 1 else ''} · "
-              + f"Longest streak: {longest} day{'s' if longest != 1 else ''}</strong></p>"
-              + "\\n" + end
+          line = (
+              f'<p align="center"><strong>{year} YTD: {total} contributions · '
+              f'Current streak: {current} day{"s" if current != 1 else ""} · '
+              f'Longest streak: {longest} day{"s" if longest != 1 else ""}</strong></p>'
           )
+          block = start + "\\n" + line + "\\n" + end
 
           readme_path = Path("README.md")
           readme = readme_path.read_text(encoding="utf-8")
-          if start in readme and end in readme:
-              before, tail = readme.split(start, 1)
-              _, after = tail.split(end, 1)
-              readme = before + block + after
-          else:
-              anchor = "</div>\\n\\n<br />"
-              if anchor not in readme:
-                  raise SystemExit("Could not find the GitHub activity section.")
-              readme = readme.replace(anchor, "</div>\\n\\n" + block + "\\n\\n<br />", 1)
-          readme_path.write_text(readme, encoding="utf-8")
-          print(f"Current {year} contributions: {total}; current streak: {current}; longest streak: {longest}.")
+          if start not in readme or end not in readme:
+              raise SystemExit("Live activity count markers are missing from README.")
+          before, tail = readme.split(start, 1)
+          _, after = tail.split(end, 1)
+          readme_path.write_text(before + block + after, encoding="utf-8")
+
+          print(f"Updated {year} metrics: {total} contributions, {current}-day current streak, {longest}-day longest streak.")
           PY
 
       - name: Commit refreshed metrics
