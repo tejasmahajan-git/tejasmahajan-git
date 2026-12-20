@@ -15,7 +15,9 @@
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejasmahajan-git)
 </div>
 
-<!-- LIVE_ACTIVITY_COUNTS -->\n<p align="center"><strong>2026 YTD: 90 contributions · Current streak: 2 days · Longest streak: 2 days</strong></p>\n<!-- END_LIVE_ACTIVITY_COUNTS -->
+<!-- LIVE_ACTIVITY_COUNTS -->
+<p align="center"><strong>2026 YTD: 90 contributions · Current streak: 2 days · Longest streak: 2 days</strong></p>
+<!-- END_LIVE_ACTIVITY_COUNTS -->
 
 <br />
 

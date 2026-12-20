@@ -88,7 +88,7 @@ jobs:
               f'Current streak: {current} day{"s" if current != 1 else ""} · '
               f'Longest streak: {longest} day{"s" if longest != 1 else ""}</strong></p>'
           )
-          block = start + "\\n" + line + "\\n" + end
+          block = start + "\n" + line + "\n" + end
 
           readme_path = Path("README.md")
           readme = readme_path.read_text(encoding="utf-8")
