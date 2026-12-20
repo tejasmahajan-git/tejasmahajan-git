@@ -1,68 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Core Analytics Pillars">
-  <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1526" />
-      <stop offset="100%" stop-color="#111827" />
-    </linearGradient>
-    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="100%" stop-color="#60a5fa" />
-    </linearGradient>
-    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#818cf8" />
-      <stop offset="100%" stop-color="#a78bfa" />
-    </linearGradient>
-    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34d399" />
-      <stop offset="100%" stop-color="#2dd4bf" />
-    </linearGradient>
-    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#fbbf24" />
-      <stop offset="100%" stop-color="#fb923c" />
-    </linearGradient>
-  </defs>
-
-  <!-- Card 1 -->
-  <g transform="translate(0, 8)">
-    <rect width="282" height="154" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
-    <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#c1)" />
-    <text x="20" y="34" fill="#38bdf8" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700">01 // ML &amp; NLP</text>
-    <text x="20" y="64" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="700">Predictive Modelling</text>
-    <text x="20" y="92" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13">DistilBERT sentiment models,</text>
-    <text x="20" y="110" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13">Bootstrap Forest &amp; ROC/AUC.</text>
-    <text x="20" y="136" fill="#7dd3fc" font-family="Consolas, 'Courier New', monospace" font-size="11.5">PyTorch · Scikit-learn · JMP</text>
-  </g>
-
-  <!-- Card 2 -->
-  <g transform="translate(306, 8)">
-    <rect width="282" height="154" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
-    <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#c2)" />
-    <text x="20" y="34" fill="#818cf8" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700">02 // ECONOMETRICS</text>
-    <text x="20" y="64" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="700">Time Series &amp; Panels</text>
-    <text x="20" y="92" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13">ADF stationarity, ARIMA/SARIMA</text>
-    <text x="20" y="110" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13">&amp; cross-country panel models.</text>
-    <text x="20" y="136" fill="#c4b5fd" font-family="Consolas, 'Courier New', monospace" font-size="11.5">SARIMA · OLS · EViews · JMP</text>
-  </g>
-
-  <!-- Card 3 -->
-  <g transform="translate(612, 8)">
-    <rect width="282" height="154" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
-    <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#c3)" />
-    <text x="20" y="34" fill="#34d399" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700">03 // CUSTOMER ANALYTICS</text>
-    <text x="20" y="64" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="700">Segmentation &amp; Lift</text>
-    <text x="20" y="92" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13">RFM scoring, Market Basket,</text>
-    <text x="20" y="110" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13">Factor Analysis, K-Means &amp; MDS.</text>
-    <text x="20" y="136" fill="#6ee7b7" font-family="Consolas, 'Courier New', monospace" font-size="11.5">RFM · MBA · K-Means · MDS</text>
-  </g>
-
-  <!-- Card 4 -->
-  <g transform="translate(918, 8)">
-    <rect width="282" height="154" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
-    <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#c4)" />
-    <text x="20" y="34" fill="#fbbf24" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700">04 // BI &amp; SYSTEMS</text>
-    <text x="20" y="64" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="700">Dashboards &amp; Quant</text>
-    <text x="20" y="92" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13">Power BI storytelling, crypto</text>
-    <text x="20" y="110" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13">backtesting &amp; Streamlit tools.</text>
-    <text x="20" y="136" fill="#fde68a" font-family="Consolas, 'Courier New', monospace" font-size="11.5">Power BI · Python · Streamlit</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="154" viewBox="0 0 1280 154" role="img">
+<defs></defs>
+<rect width="1280" height="154" fill="#08090D"/>
+<rect x="4" y="5" width="246" height="144" rx="7" fill="#101116" stroke="#343640"/>
+<text x="20" y="39" fill="#173B73" font-family="monospace" font-size="15">01</text>
+<path d="M204 20l8 15h-16z" fill="#173B73"/>
+<text x="20" y="79" fill="#F2F1F3" font-family="Arial,sans-serif" font-size="16" font-weight="700">PREDICTIVE MODELLING</text>
+<text x="20" y="112" fill="#A0A2AD" font-family="monospace" font-size="11">Classification · validation</text>
+<path d="M20 132H225" stroke="#173B73" stroke-opacity=".55"/>
+<rect x="260" y="5" width="246" height="144" rx="7" fill="#101116" stroke="#343640"/>
+<text x="276" y="39" fill="#173B73" font-family="monospace" font-size="15">02</text>
+<path d="M460 20l8 15h-16z" fill="#173B73"/>
+<text x="276" y="79" fill="#F2F1F3" font-family="Arial,sans-serif" font-size="16" font-weight="700">ECONOMETRICS</text>
+<text x="276" y="112" fill="#A0A2AD" font-family="monospace" font-size="11">Panel models · inference</text>
+<path d="M276 132H481" stroke="#173B73" stroke-opacity=".55"/>
+<rect x="516" y="5" width="246" height="144" rx="7" fill="#101116" stroke="#343640"/>
+<text x="532" y="39" fill="#173B73" font-family="monospace" font-size="15">03</text>
+<path d="M716 20l8 15h-16z" fill="#173B73"/>
+<text x="532" y="79" fill="#F2F1F3" font-family="Arial,sans-serif" font-size="16" font-weight="700">TIME SERIES</text>
+<text x="532" y="112" fill="#A0A2AD" font-family="monospace" font-size="11">ARIMA · forecasting</text>
+<path d="M532 132H737" stroke="#173B73" stroke-opacity=".55"/>
+<rect x="772" y="5" width="246" height="144" rx="7" fill="#101116" stroke="#343640"/>
+<text x="788" y="39" fill="#173B73" font-family="monospace" font-size="15">04</text>
+<path d="M972 20l8 15h-16z" fill="#173B73"/>
+<text x="788" y="79" fill="#F2F1F3" font-family="Arial,sans-serif" font-size="16" font-weight="700">NLP & TRANSFORMERS</text>
+<text x="788" y="112" fill="#A0A2AD" font-family="monospace" font-size="11">Text classification</text>
+<path d="M788 132H993" stroke="#173B73" stroke-opacity=".55"/>
+<rect x="1028" y="5" width="246" height="144" rx="7" fill="#101116" stroke="#343640"/>
+<text x="1044" y="39" fill="#173B73" font-family="monospace" font-size="15">05</text>
+<path d="M1228 20l8 15h-16z" fill="#173B73"/>
+<text x="1044" y="79" fill="#F2F1F3" font-family="Arial,sans-serif" font-size="16" font-weight="700">BUSINESS INTELLIGENCE</text>
+<text x="1044" y="112" fill="#A0A2AD" font-family="monospace" font-size="11">Power BI · reporting</text>
+<path d="M1044 132H1249" stroke="#173B73" stroke-opacity=".55"/>
 </svg>

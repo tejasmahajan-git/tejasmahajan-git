@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="95" viewBox="0 0 1200 95" role="img">
+<defs></defs>
+<rect width="1200" height="95" rx="8" fill="#08090D"/>
+<path d="M0 1H1200" stroke="#173B73" stroke-width="2"/>
+<text x="30" y="48" fill="#F2F1F3" font-family="monospace" font-size="17" letter-spacing="2">BUILT WITH CURIOSITY. TESTED WITH DATA.</text>
+<text x="1170" y="48" text-anchor="end" fill="#A0A2AD" font-family="monospace" font-size="12">TM / END OF PROFILE</text>
+</svg>

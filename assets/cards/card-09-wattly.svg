@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img">
+<defs></defs>
+<rect width="760" height="220" rx="12" fill="#101116" stroke="#343640"/>
+<rect x="0" y="0" width="7" height="220" rx="3" fill="#173B73"/>
+<text x="30" y="42" fill="#173B73" font-family="monospace" font-size="15" letter-spacing="2">09 / PROJECT</text>
+<text x="30" y="88" fill="#F2F1F3" font-family="Arial,sans-serif" font-size="25" font-weight="700">WATTLY</text>
+<text x="30" y="124" fill="#9FE8FF" font-family="monospace" font-size="13" letter-spacing="1">WEB APP / PRODUCT</text>
+<text x="30" y="165" fill="#A0A2AD" font-family="Arial,sans-serif" font-size="15">Marketplace · SEO inspection</text>
+<path d="M30 190H340" stroke="#343640"/>
+<text x="30" y="208" fill="#686B76" font-family="monospace" font-size="10">OPEN REPOSITORY ↗</text>
+<rect x="395" y="22" width="340" height="176" rx="8" fill="#08090D" stroke="#343640"/>
+<path d="M430 170 L480 142 L530 154 L580 92 L630 115 L680 70" fill="none" stroke="#173B73" stroke-width="4"/><path d="M430 180H700" stroke="#343640"/>
+<path d="M715 22V198" stroke="#173B73" stroke-opacity=".35"/>
+
+</svg>
