@@ -16,7 +16,7 @@
 </div>
 
 <!-- LIVE_ACTIVITY_COUNTS -->
-<p align="center"><strong>2026 YTD: 91 contributions · Current streak: 2 days · Longest streak: 2 days</strong></p>
+<p align="center"><strong>2026 YTD: 91 contributions · Current streak: 0 days · Longest streak: 2 days</strong></p>
 <!-- END_LIVE_ACTIVITY_COUNTS -->
 
 <br />
