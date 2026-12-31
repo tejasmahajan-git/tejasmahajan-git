@@ -35,7 +35,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/tejasmahajan-git/amazon-review-transformer">🤖 Amazon Review Transformer</a></h4>
-      <p>Fine-tuned <b>DistilBERT</b> transformer model for sentiment analysis and text classification on Amazon product reviews.</p>
+      <p>Pretrained <b>DistilBERT</b> transformer model for sentiment analysis and text classification on Amazon product reviews.</p>
       <code>Python</code> <code>PyTorch</code> <code>DistilBERT</code> <code>NLP</code>
     </td>
     <td width="50%" valign="top">
